@@ -1,5 +1,12 @@
-# Aplikasi Analisis Struktur & Desain Balok Beton Bertulang (SNI 1727:2020 & SNI 2847:2019)
+# UAS - Aplikasi Analisis Struktur & Desain Balok Beton Bertulang (SNI 1727:2020 & SNI 2847:2019)
 
+## Identitas
+- Nama: mukhlis
+- NIM: D1011211128
+- Produ: Teknik Sipil, Universitas Tanjungpura
+- Repo: uas-pemrog-d1011211128
+
+## Ringkasan Proyek
 Aplikasi desktop rekayasa struktur berbasis **Python** dan **PySide6** untuk pemodelan pembebanan pelat ke balok, analisis statika gaya-gaya dalam, perancangan penulangan lentur, geser, dan aksial balok beton bertulang, serta pembuatan laporan teknis profesional dalam format **PDF (300 DPI)** dan **CSV**.
 
 ---
@@ -66,7 +73,7 @@ Proyek ini telah dilengkapi dengan berkas `requirements.txt` untuk memudahkan in
 
 ```powershell
 # 1. Masuk ke direktori utama proyek
-cd path\ke\folder\Balok
+cd ..\Analisa-Struktur-Balok
 
 # 2. Buat virtual environment (.venv)
 python -m venv .venv
