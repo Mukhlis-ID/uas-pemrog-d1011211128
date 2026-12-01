@@ -3,8 +3,6 @@
 ## Identitas
 - Nama Lengkap        : [Mukhlis]
 - NIM                 : [D1011211128]
-- Prodi               : Teknik Sipil, Universitas Tanjungpura
-- Repo                : uas-pemrog-d1011211128
 - Tema Pilihan        : [Tema A]
 - Sub-Varian Kasus    : [A1]
 - Nilai Modulasi NIM  : N1= 8, N2= 2, N12= 28
