@@ -1,4 +1,4 @@
-# UAS - Aplikasi Analisis Struktur & Desain Balok Beton Bertulang (SNI 1727:2020 & SNI 2847:2019)
+# UAS - PROYEK UAS PEMROGRAMAN KOMPUTER (TKS-2163)
 
 ## Identitas
 - Nama Lengkap        : [Mukhlis]
