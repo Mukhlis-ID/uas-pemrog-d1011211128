@@ -1,10 +1,13 @@
 # UAS - Aplikasi Analisis Struktur & Desain Balok Beton Bertulang (SNI 1727:2020 & SNI 2847:2019)
 
 ## Identitas
-- Nama: mukhlis
-- NIM: D1011211128
-- Produ: Teknik Sipil, Universitas Tanjungpura
-- Repo: uas-pemrog-d1011211128
+- Nama Lengkap        : [Mukhlis]
+- NIM                 : [D1011211128]
+- Prodi               : Teknik Sipil, Universitas Tanjungpura
+- Repo                : uas-pemrog-d1011211128
+- Tema Pilihan        : [Tema A]
+- Sub-Varian Kasus    : [A1]
+- Nilai Modulasi NIM  : N1= 8, N2= 2, N12= 28
 
 ## Ringkasan Proyek
 Aplikasi desktop rekayasa struktur berbasis **Python** dan **PySide6** untuk pemodelan pembebanan pelat ke balok, analisis statika gaya-gaya dalam, perancangan penulangan lentur, geser, dan aksial balok beton bertulang, serta pembuatan laporan teknis profesional dalam format **PDF (300 DPI)** dan **CSV**.
