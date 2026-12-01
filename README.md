@@ -43,13 +43,14 @@ Aplikasi desktop rekayasa struktur berbasis **Python** dan **PySide6** untuk pem
 ## Struktur Direktori Proyek
 
 ```text
+Data/                              # Data masukan untuk perancangan balok beton bertulang & penulangannya
 Analisa-Struktur-Balok/
 ├── main.py                        # Titik masuk utama (entry point) aplikasi
 ├── modules/
 │   ├── analysis/
-│   │   └── analysis.py            # Mesin analisis struktur (AnalisaStruktur) & desain RC (design_beam_rc)
+│   │   └── analysis.py            # Mesin analisis struktur
 │   ├── database/
-│   │   └── data.py                # Struktur data (PreliminaryInput, DesignInput) & repositori rekaman
+│   │   └── data.py                # Struktur data (PreliminaryInput, DesignInput, termasuk N1, N2, dan N12) & repositori rekaman
 │   └── export/
 │       └── export.py              # Generator laporan HTML, ekspor CSV, dan renderer PDF 300 DPI
 ├── ui/
@@ -57,6 +58,7 @@ Analisa-Struktur-Balok/
 ├── requirements.txt               # Daftar pustaka Python yang dibutuhkan
 ├── LICENSE.md                     # Lisensi proyek (MIT License)
 └── README.md                      # Dokumentasi proyek
+Output/                            # berisi Laporan Desain Balok Beton Bertulang & Penulangannya
 ```
 
 ---
